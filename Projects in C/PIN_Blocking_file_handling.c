@@ -1,3 +1,4 @@
+// Developed by Mohit Chand Thakuri
 #include<stdio.h>
 int passkey(int retrived_password);
 int main()
